@@ -8,7 +8,7 @@ import com.example.roomworkshop.data.dao.NoteDao
 import com.example.roomworkshop.data.entity.Note
 
 /**
- * 🗃️ ZADANIE 1 - Database
+ * ZADANIE 1 - Database
  *
  * Klasa Database łączy wszystkie komponenty Room w całość.
  * Uzupełnij konfigurację bazy danych.

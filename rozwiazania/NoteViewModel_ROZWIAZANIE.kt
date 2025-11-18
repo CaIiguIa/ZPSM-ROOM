@@ -43,8 +43,4 @@ class NoteViewModel(private val repository: NoteRepository) : ViewModel() {
         }
     }
 
-    fun clearAllNotes() {
-        viewModelScope.launch {
-        }
-    }
 }

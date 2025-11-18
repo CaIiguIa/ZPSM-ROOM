@@ -14,10 +14,13 @@ interface NoteDao {
     fun getAllNotes(): Flow<List<Note>>
 
     @Insert
-    suspend fun insert(note: Note)
+    suspend fun insert(note: Note) // suspend ponieważ operacja nie jest natychmiastowa
 
     @Delete
     suspend fun delete(note: Note)
+
+
+
 
     @Query("SELECT * FROM notes ORDER BY timestamp DESC")
     fun getAllNotesRx(): Flowable<List<Note>>
